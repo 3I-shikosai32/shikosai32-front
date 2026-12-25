@@ -9129,10 +9129,10 @@ gtoken@^6.1.0:
     google-p12-pem "^4.0.0"
     jws "^4.0.0"
 
-hamburger-react@2.5.0:
-  version "2.5.0"
-  resolved "https://registry.yarnpkg.com/hamburger-react/-/hamburger-react-2.5.0.tgz#7c0148af8f02f3b693564d69e590d02db8ffc221"
-  integrity sha512-5GSXe+ucxTPJ0SkhIsPQ/PRDweZPIKya1lfahAuExx31SdheeUA4uOPfQIAirbKona8hvo79VDr5LJQzPXsdpw==
+hamburger-react@3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/hamburger-react/-/hamburger-react-3.0.0.tgz#d152728b164c5e4d2e4032ee83c1f09d4224cd86"
+  integrity sha512-9gFqB2iZOWgkd6xn8nWuQcob9rsr9DZe48Bl5/viV3V0XakVrlJSPNd5/ocw2Mr5HuPGzd1awbc3qmTN4u+CMg==
 
 hamt_plus@1.0.2:
   version "1.0.2"
