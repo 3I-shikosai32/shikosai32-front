@@ -100,7 +100,7 @@
     "jest-environment-jsdom": "29.0.3",
     "postcss": "8.4.16",
     "prettier": "2.7.1",
-    "sass": "1.55.0",
+    "sass": "2.3.0",
     "sass-loader": "13.0.2",
     "storybook-addon-next-router": "4.0.0",
     "style-loader": "3.3.1",
